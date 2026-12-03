@@ -31,7 +31,7 @@
 
 ## Building in public
 
-- [Workboard Starter](https://github.com/2xgrowthagency/workboard-starter) — a practical queue and orchestration protocol for local coding agents
+- [Workboard Core](https://github.com/2xgrowthagency/workboard-core) — a practical queue and orchestration protocol for local coding agents
 - [Shopify AI Toolkit Skill](https://github.com/2xgrowthagency/shopify-ai-toolkit-skill) — Shopify documentation search and validation for GraphQL, Liquid, Hydrogen, and more
 - [RTK](https://github.com/2xgrowthagency/rtk) — a small CLI proxy that cuts token usage on common development commands
 - [2x Handbook](https://github.com/2xgrowthagency/handbook) — the operating playbook behind how we work
