@@ -1,13 +1,11 @@
 # 2x Growth Agency
 
-We’re a performance marketing agency for e-commerce and SaaS teams. We publish software tools and research from our work.
+Public tools and research from [2x](https://2x.agency), a performance marketing agency for e-commerce and SaaS teams.
 
-## Public projects
+## Projects
 
-- [Shopify AI Toolkit Skill](https://github.com/2xgrowthagency/shopify-ai-toolkit-skill) — An OpenClaw integration for searching Shopify’s developer docs and validating GraphQL and Liquid.
-- [Image Generation Cost Analysis](https://github.com/2xgrowthagency/image-generation-cost-analysis) — A comparison of published image generation prices, with a calculator for exploring hypothetical costs at different volumes.
-- [Workboard Core](https://github.com/2xgrowthagency/workboard-core) — A Git-based protocol and reusable files for tracking work from assignment through review.
-- [Make No Mistakes](https://github.com/2xgrowthagency/make-no-mistakes) — A guide for choosing software checks based on the risk of a change, with Crosscheck for recording verification results.
-- [RTK](https://github.com/2xgrowthagency/rtk) — Our fork of [upstream RTK](https://github.com/rtk-ai/rtk), a command-line proxy that trims terminal output before it reaches a language model.
-
-[Agency website](https://2x.agency)
+- [Shopify AI Toolkit Skill](https://github.com/2xgrowthagency/shopify-ai-toolkit-skill) — OpenClaw skill for searching Shopify developer docs and validating GraphQL and Liquid.
+- [Image Generation Cost Analysis](https://github.com/2xgrowthagency/image-generation-cost-analysis) — Pricing report and browser calculator comparing Higgsfield image credits with OpenRouter.
+- [Workboard Core](https://github.com/2xgrowthagency/workboard-core) — Git-backed workflow, templates, and CLI checks for tracking work from queue to review.
+- [Make No Mistakes](https://github.com/2xgrowthagency/make-no-mistakes) — Risk-based guide for choosing software checks, with Crosscheck to verify evidence against the version under review.
+- [RTK](https://github.com/2xgrowthagency/rtk) — Fork of [rtk-ai/rtk](https://github.com/rtk-ai/rtk), a CLI proxy that trims terminal output before it reaches a language model.
