@@ -4,6 +4,7 @@ Public tools and research from [2x](https://2x.agency), a performance marketing 
 
 ## Projects
 
+- [2x Panels for Infinitary](https://github.com/2xgrowthagency/infinitary-panels) — Side panels for the Infinitary app that show computer load and AI plan allowances.
 - [Shopify AI Toolkit Skill](https://github.com/2xgrowthagency/shopify-ai-toolkit-skill) — OpenClaw skill for searching Shopify developer docs and validating GraphQL and Liquid.
 - [Image Generation Cost Analysis](https://github.com/2xgrowthagency/image-generation-cost-analysis) — Pricing report and browser calculator comparing Higgsfield image credits with OpenRouter.
 - [Workboard Core](https://github.com/2xgrowthagency/workboard-core) — Git-backed workflow, templates, and CLI checks for tracking work from queue to review.
